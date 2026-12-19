@@ -1,0 +1,2 @@
+*.sol -text
+*.sh text eol=lf
