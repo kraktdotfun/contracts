@@ -2,7 +2,7 @@
 
 Official smart contracts for [Krakt](https://krakt.fun) on **Ink mainnet** · Chain ID `57073`
 
-[Solidity source](src) · [Contract ABIs](abi) · [Live addresses](https://krakt.fun/api/v1/contracts)
+[Solidity source](src) · [Contract ABIs](abi) · [Addresses](#ink-mainnet) · [V2 contracts](https://github.com/kraktdotfun/contracts-v2)
 
 ## Contracts
 
